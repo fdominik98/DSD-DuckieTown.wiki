@@ -11,3 +11,4 @@
 - How to, detailed tutorial for training and testing. Environment as well -Dominik
 - How we run the simulation and what are the results - Dominik
 - Comments
+- PDF in LaTeX

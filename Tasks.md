@@ -10,3 +10,4 @@
 - New model validation and test result documentation (just like before)
 - How to, detailed tutorial for training and testing. Environment as well -Dominik
 - How we run the simulation and what are the results - Dominik
+- Comments
